@@ -6,7 +6,7 @@ public class Test
 	public static void main(String[] args) 
 	{
 		// show toast
-		Toast t = new Toast( "Testing, 1,2,3...",  2000 ).showToast();
+		Toast t = new Toast( "Testing, 1,2,3...", Toast.TWO_SECONDS ).showToast();
 		
 		try { Thread.sleep( 4000 ); } 
 		catch ( InterruptedException ignored ) {}
@@ -19,3 +19,5 @@ public class Test
 	}
 }
 ~~~ 
+
+***
